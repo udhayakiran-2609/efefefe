@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: efefefe
+  description: efefefe
+  annotations:
+    github.com/project-slug: udhayakiran-2609/efefefe
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: efefefe
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/efefefe
